@@ -83,4 +83,4 @@ faa4e792db4add35084f23164cacabfa29c2c8d6b916bebbc499f5a3cfcc3f9d  data/raw/BS-cl
 dd4a52e7bed7658e204e9ac59e21e6c46764644a3ee51d30d397516d82e56bc7  data/raw/BS-claude-sonnet-5-5/requests.jsonl.gz
 1921987f5c89f9731903873b2fd1a6ccc88af201bf18c2eb13c76ec593113fd1  data/raw/BS-claude-sonnet-5-5/results.jsonl.gz
 eaf59e88a7666059154d42520716f9f2d00246e187eeb28b6476e3e0692cd639  data/scored/scored_rows.csv.gz
-b8b9db5fb080690cafbc8294efa983f8cc56a66afc53494584a77a1197935431  data/validation/utility_check_sample.csv
+fb79a555f4c80f43cb0897b3b34d545b38732452604ea1240445cf423dd860e2  data/validation/utility_check_sample.csv

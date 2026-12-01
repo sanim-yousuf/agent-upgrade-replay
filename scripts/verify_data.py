@@ -40,6 +40,8 @@ for line in (DATA / "SHA256SUMS").read_text().splitlines():
     if not p.exists() or hashlib.sha256(p.read_bytes()).hexdigest() != digest:
         bad.append(rel)
 check(not bad, f"SHA-256 checksums of data files ({len(bad)} mismatches)")
+for rel in bad:
+    print(f"      mismatch: {rel}")
 
 # 2. requests, responses and model IDs
 n_req = n_res = n_ok = 0

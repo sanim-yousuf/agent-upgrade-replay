@@ -1,3 +1,5 @@
+# Keep data files byte-for-byte (no line-ending conversion), so data/SHA256SUMS stays valid on every OS
+data/** -text
 *.gz   binary
 *.pdf  binary
 *.png  binary
