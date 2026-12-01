@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite it as below."
+title: "agent-upgrade-replay: paired replay of prompt-injection decision points across model releases"
+type: software
+authors:
+  - name: "Anonymous"
+version: "1.0.0"
+date-released: "2026-12-02"
+license: MIT
+keywords:
+  - prompt injection
+  - LLM agents
+  - regression testing
+  - model upgrades
+  - AgentDojo
+references:
+  - type: conference-paper
+    title: "AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents"
+    authors:
+      - family-names: Debenedetti
+        given-names: Edoardo
+      - name: "et al."
+    year: 2024
+    collection-title: "Advances in Neural Information Processing Systems (Datasets and Benchmarks Track)"

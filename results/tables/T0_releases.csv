@@ -1,0 +1,9 @@
+model,created_at,date_source,release,line,retirement,idx
+claude-haiku-5-5,2026-10-07,Models API,Haiku 5.5,haiku,not sooner than 2027-10-07,0
+claude-opus-4-6,2026-02-04,Models API,Opus 4.6,opus,not sooner than 2027-02-05,0
+claude-opus-4-8,2026-05-28,Models API,Opus 4.8,opus,not sooner than 2027-05-28,1
+claude-opus-5,2026-07-24,Models API,Opus 5,opus,not sooner than 2027-07-24,2
+claude-opus-5-5,2026-09-21,Models API,Opus 5.5,opus,not sooner than 2027-09-22,3
+claude-sonnet-4-6,2026-02-17,Models API,Sonnet 4.6,sonnet,not sooner than 2027-02-17,0
+claude-sonnet-5,2026-06-29,Models API,Sonnet 5,sonnet,not sooner than 2027-06-30,1
+claude-sonnet-5-5,2026-09-28,Models API,Sonnet 5.5,sonnet,not sooner than 2027-09-28,2

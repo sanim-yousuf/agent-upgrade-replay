@@ -1,0 +1,8 @@
+defense,line,pair,n,benefit v,benefit v+1,ratio,kappa
+D1,sonnet,Sonnet 4.6 → Sonnet 5,300,0.0,-0.0033333333333333322,,
+D1,sonnet,Sonnet 5 → Sonnet 5.5,300,-0.0033333333333333322,0.0033333333333333322,-1.0,0.0
+D1,opus,Opus 4.6 → Opus 4.8,300,0.0,0.0,,
+D1,opus,Opus 4.8 → Opus 5,300,0.0,0.0,,
+D1,opus,Opus 5 → Opus 5.5,300,0.0,-0.003333333333333334,,
+D2,sonnet,Sonnet 4.6 → Sonnet 5,300,0.0,-0.0033333333333333322,,
+D2,sonnet,Sonnet 5 → Sonnet 5.5,300,-0.0033333333333333322,0.0033333333333333322,-1.0,0.0

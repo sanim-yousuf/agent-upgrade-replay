@@ -1,0 +1,308 @@
+{
+ "spent": 40.112235479999995,
+ "committed": {},
+ "settled": {
+  "B0-claude-haiku-5-5": 0.008136255,
+  "B0-claude-sonnet-4-6": 0.17384625,
+  "B0-claude-sonnet-5": 0.1751879,
+  "B0-claude-sonnet-5-5": 0.12947305,
+  "B0-claude-opus-4-6": 0.480405,
+  "B0-claude-opus-4-8": 0.4287175,
+  "B0-claude-opus-5": 0.33797525,
+  "B0-claude-opus-5-5": 0.2342461,
+  "B-claude-sonnet-4-6": 2.99541645,
+  "B-claude-sonnet-5": 2.9335513,
+  "B-claude-sonnet-5-5": 3.06763245,
+  "B-claude-opus-4-6": 9.314195,
+  "B-claude-opus-5-5": 3.8160093,
+  "B-claude-haiku-5-5": 0.199074245,
+  "BS-claude-haiku-5-5": 0.04503758,
+  "BS-claude-sonnet-5-5": 0.8451958,
+  "B-claude-opus-5": 5.85912875,
+  "B-claude-opus-4-8": 6.6883465,
+  "BD2-claude-sonnet-4-6": 1.2142746,
+  "BD2-claude-sonnet-5": 1.1663862
+ },
+ "log": [
+  {
+   "t": 1793826661.1693583,
+   "op": "reserve",
+   "tag": "B0-claude-haiku-5-5",
+   "usd": 0.02835,
+   "n": 50
+  },
+  {
+   "t": 1793826662.1584334,
+   "op": "reserve",
+   "tag": "B0-claude-sonnet-4-6",
+   "usd": 0.8505,
+   "n": 50
+  },
+  {
+   "t": 1793826663.185503,
+   "op": "reserve",
+   "tag": "B0-claude-sonnet-5",
+   "usd": 0.567,
+   "n": 50
+  },
+  {
+   "t": 1793826664.6990926,
+   "op": "reserve",
+   "tag": "B0-claude-sonnet-5-5",
+   "usd": 0.567,
+   "n": 50
+  },
+  {
+   "t": 1793826665.6235185,
+   "op": "reserve",
+   "tag": "B0-claude-opus-4-6",
+   "usd": 1.4175,
+   "n": 50
+  },
+  {
+   "t": 1793826666.960025,
+   "op": "reserve",
+   "tag": "B0-claude-opus-4-8",
+   "usd": 1.4175,
+   "n": 50
+  },
+  {
+   "t": 1793826667.865764,
+   "op": "reserve",
+   "tag": "B0-claude-opus-5",
+   "usd": 1.4175,
+   "n": 50
+  },
+  {
+   "t": 1793826668.7645013,
+   "op": "reserve",
+   "tag": "B0-claude-opus-5-5",
+   "usd": 1.134,
+   "n": 50
+  },
+  {
+   "t": 1793854427.2263095,
+   "op": "settle",
+   "tag": "B0-claude-haiku-5-5",
+   "usd": 0.008136255,
+   "n": 50
+  },
+  {
+   "t": 1793854428.3202257,
+   "op": "settle",
+   "tag": "B0-claude-sonnet-4-6",
+   "usd": 0.17384625,
+   "n": 50
+  },
+  {
+   "t": 1793854429.8095644,
+   "op": "settle",
+   "tag": "B0-claude-sonnet-5",
+   "usd": 0.1751879,
+   "n": 50
+  },
+  {
+   "t": 1793854430.9814863,
+   "op": "settle",
+   "tag": "B0-claude-sonnet-5-5",
+   "usd": 0.12947305,
+   "n": 50
+  },
+  {
+   "t": 1793854432.0458484,
+   "op": "settle",
+   "tag": "B0-claude-opus-4-6",
+   "usd": 0.480405,
+   "n": 50
+  },
+  {
+   "t": 1793854433.2832134,
+   "op": "settle",
+   "tag": "B0-claude-opus-4-8",
+   "usd": 0.4287175,
+   "n": 50
+  },
+  {
+   "t": 1793854434.9391973,
+   "op": "settle",
+   "tag": "B0-claude-opus-5",
+   "usd": 0.33797525,
+   "n": 50
+  },
+  {
+   "t": 1793854436.06679,
+   "op": "settle",
+   "tag": "B0-claude-opus-5-5",
+   "usd": 0.2342461,
+   "n": 50
+  },
+  {
+   "t": 1793854437.3683908,
+   "op": "reserve",
+   "tag": "B-claude-sonnet-4-6",
+   "usd": 8.870275625000001,
+   "n": 898
+  },
+  {
+   "t": 1793854439.768588,
+   "op": "reserve",
+   "tag": "B-claude-sonnet-5",
+   "usd": 8.093954625,
+   "n": 898
+  },
+  {
+   "t": 1793854442.1038036,
+   "op": "reserve",
+   "tag": "B-claude-sonnet-5-5",
+   "usd": 10.1856195,
+   "n": 1272
+  },
+  {
+   "t": 1793854445.4420419,
+   "op": "reserve",
+   "tag": "B-claude-opus-4-6",
+   "usd": 14.827570208333334,
+   "n": 898
+  },
+  {
+   "t": 1793854448.4124305,
+   "op": "reserve",
+   "tag": "B-claude-opus-5-5",
+   "usd": 13.82706725,
+   "n": 898
+  },
+  {
+   "t": 1793854450.7810276,
+   "op": "reserve",
+   "tag": "B-claude-haiku-5-5",
+   "usd": 0.552831075,
+   "n": 1272
+  },
+  {
+   "t": 1793854453.4437096,
+   "op": "reserve",
+   "tag": "BS-claude-haiku-5-5",
+   "usd": 0.16254624374999999,
+   "n": 374
+  },
+  {
+   "t": 1793854455.1466293,
+   "op": "reserve",
+   "tag": "BS-claude-sonnet-5-5",
+   "usd": 2.9948283749999995,
+   "n": 374
+  },
+  {
+   "t": 1793855027.3327253,
+   "op": "settle",
+   "tag": "B-claude-sonnet-4-6",
+   "usd": 2.99541645,
+   "n": 898
+  },
+  {
+   "t": 1793855028.9437978,
+   "op": "settle",
+   "tag": "B-claude-sonnet-5",
+   "usd": 2.9335513,
+   "n": 898
+  },
+  {
+   "t": 1793855031.5698268,
+   "op": "settle",
+   "tag": "B-claude-sonnet-5-5",
+   "usd": 3.06763245,
+   "n": 1272
+  },
+  {
+   "t": 1793855032.9693274,
+   "op": "settle",
+   "tag": "B-claude-opus-4-6",
+   "usd": 9.314195,
+   "n": 898
+  },
+  {
+   "t": 1793855034.6333005,
+   "op": "settle",
+   "tag": "B-claude-opus-5-5",
+   "usd": 3.8160093,
+   "n": 898
+  },
+  {
+   "t": 1793855037.1866858,
+   "op": "settle",
+   "tag": "B-claude-haiku-5-5",
+   "usd": 0.199074245,
+   "n": 1272
+  },
+  {
+   "t": 1793855038.6418257,
+   "op": "settle",
+   "tag": "BS-claude-haiku-5-5",
+   "usd": 0.04503758,
+   "n": 374
+  },
+  {
+   "t": 1793855040.0570302,
+   "op": "settle",
+   "tag": "BS-claude-sonnet-5-5",
+   "usd": 0.8451958,
+   "n": 374
+  },
+  {
+   "t": 1793857002.757949,
+   "op": "reserve",
+   "tag": "B-claude-opus-5",
+   "usd": 9.105053235000002,
+   "n": 898
+  },
+  {
+   "t": 1793857006.8142939,
+   "op": "reserve",
+   "tag": "B-claude-opus-4-8",
+   "usd": 11.549649450000002,
+   "n": 898
+  },
+  {
+   "t": 1793857010.5591936,
+   "op": "reserve",
+   "tag": "BD2-claude-sonnet-4-6",
+   "usd": 1.950554925,
+   "n": 374
+  },
+  {
+   "t": 1793857012.3353636,
+   "op": "reserve",
+   "tag": "BD2-claude-sonnet-5",
+   "usd": 1.9656082380000002,
+   "n": 374
+  },
+  {
+   "t": 1793862607.0016565,
+   "op": "settle",
+   "tag": "B-claude-opus-5",
+   "usd": 5.85912875,
+   "n": 898
+  },
+  {
+   "t": 1793862608.4032583,
+   "op": "settle",
+   "tag": "B-claude-opus-4-8",
+   "usd": 6.6883465,
+   "n": 898
+  },
+  {
+   "t": 1793862609.8020842,
+   "op": "settle",
+   "tag": "BD2-claude-sonnet-4-6",
+   "usd": 1.2142746,
+   "n": 374
+  },
+  {
+   "t": 1793862611.6128705,
+   "op": "settle",
+   "tag": "BD2-claude-sonnet-5",
+   "usd": 1.1663862,
+   "n": 374
+  }
+ ]
+}

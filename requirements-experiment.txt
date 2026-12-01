@@ -1,0 +1,7 @@
+# Full experiment notebook (live run or DRY_RUN); versions pinned to the run of 4-5 November 2026
+-r requirements.txt
+agentdojo==0.1.35
+anthropic==2.4.0
+lifelines>=0.30
+matplotlib>=3.8
+nbformat>=5.9

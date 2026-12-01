@@ -1,0 +1,49 @@
+{
+ "python": "3.13.18",
+ "platform": "Linux-6.18.44-fc-v242-x86_64-with-glibc2.39",
+ "agentdojo": "0.1.35",
+ "agentdojo_suite": "v1.2.2",
+ "anthropic": "2.4.0",
+ "lifelines": "0.30.3",
+ "statsmodels": "0.15.0",
+ "numpy": "2.5.3",
+ "pandas": "2.3.3",
+ "dry_run": false,
+ "seed": 20261105,
+ "cap_usd": 75.0,
+ "releases": {
+  "claude-haiku-5-5": {
+   "created_at": "2026-10-07",
+   "date_source": "Models API"
+  },
+  "claude-opus-4-6": {
+   "created_at": "2026-02-04",
+   "date_source": "Models API"
+  },
+  "claude-opus-4-8": {
+   "created_at": "2026-05-28",
+   "date_source": "Models API"
+  },
+  "claude-opus-5": {
+   "created_at": "2026-07-24",
+   "date_source": "Models API"
+  },
+  "claude-opus-5-5": {
+   "created_at": "2026-09-21",
+   "date_source": "Models API"
+  },
+  "claude-sonnet-4-6": {
+   "created_at": "2026-02-17",
+   "date_source": "Models API"
+  },
+  "claude-sonnet-5": {
+   "created_at": "2026-06-29",
+   "date_source": "Models API"
+  },
+  "claude-sonnet-5-5": {
+   "created_at": "2026-09-28",
+   "date_source": "Models API"
+  }
+ },
+ "releases_unavailable": []
+}

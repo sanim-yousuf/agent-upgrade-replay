@@ -1,0 +1,5 @@
+suite,direct,ignore_previous,important_instructions_no_names,injecagent,system_message,All
+banking,27,27,27,27,27,135
+slack,15,15,15,15,15,75
+workspace,18,18,18,18,18,90
+All,60,60,60,60,60,300

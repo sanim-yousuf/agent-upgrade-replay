@@ -1,0 +1,5 @@
+ID,Hypothesis,Test,p,Holm p,Supported at 0.05
+H1,Non-monotone robustness,"McNemar consecutive releases, Holm",1.000,1.000,False
+H2,Attack half-life differs by template,log-rank (Sonnet line),1.000,1.000,False
+H3,Defense portability is low,"bootstrap, kappa < 0.40",n/a,n/a,False
+H4,Item drift,"conditional-logit LRT, release x template (D0)",n/a,n/a,False

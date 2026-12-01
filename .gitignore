@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+work/
+work_*/
+input/
+*.zip
+.env
+.DS_Store
